@@ -1,0 +1,50 @@
+# AI Developer Offers
+
+A simple, open-source tracker for AI offers and programmes for developers,
+students and open-source maintainers.
+
+Many useful programmes are easy to miss: free credits, pro plans for
+maintainers, student benefits and security tools. This project collects them
+in one place, in a format anyone can search and contribute to.
+
+## Current offers
+
+| Programme | Who it is for | Benefit |
+| --- | --- | --- |
+| Codex for Open Source | Selected maintainers of critical, widely used open-source projects | 6 months of ChatGPT Pro including Codex, conditional Codex Security access, and API credits |
+
+> Offers change often. Always check the official programme page for current
+> eligibility and terms before applying. Being listed here does not guarantee
+> selection.
+
+## Usage
+
+List every offer in the tracker:
+
+```bash
+python3 offers.py
+```
+
+Search by keyword:
+
+```bash
+python3 offers.py search codex
+python3 offers.py search student
+```
+
+## Data format
+
+Offers live in `offers.json`. Each entry has a name, provider, audience,
+benefit, official URL and notes. Keeping the data separate from the code
+makes it easy to add new programmes without changing the script.
+
+## Contributing
+
+1. Add a new entry to `offers.json`.
+2. Link only to the official programme page.
+3. Describe eligibility honestly — do not promise that anyone will be selected.
+4. Open a pull request.
+
+## Licence
+
+MIT

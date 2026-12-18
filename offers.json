@@ -1,0 +1,10 @@
+[
+  {
+    "name": "Codex for Open Source",
+    "provider": "OpenAI",
+    "audience": "Selected primary or core maintainers of critical, widely used open-source projects",
+    "benefit": "6 months of ChatGPT Pro including Codex, conditional access to Codex Security, and API credits for coding and maintainer automation",
+    "url": "https://openai.com/",
+    "notes": "Applications are reviewed on a rolling basis and selected applicants are notified by email. A public GitHub repository and public profile are required in the application form."
+  }
+]

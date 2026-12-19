@@ -12,6 +12,8 @@ in one place, in a format anyone can search and contribute to.
 | Programme | Who it is for | Benefit |
 | --- | --- | --- |
 | Codex for Open Source | Selected maintainers of critical, widely used open-source projects | 6 months of ChatGPT Pro including Codex, conditional Codex Security access, and API credits |
+| Claude for Open Source | Maintainers and contributors who meet Anthropic's eligibility bars (for example 500+ dependent repositories or 200,000+ monthly downloads) | 6 months of free Claude Ultra for approved recipients |
+| GitHub Student Developer Pack | Verified students | Free GitHub Pro while you are a student, Copilot Student, Codespaces access, and partner offers |
 
 > Offers change often. Always check the official programme page for current
 > eligibility and terms before applying. Being listed here does not guarantee

@@ -1,10 +1,1 @@
-[
-  {
-    "name": "Codex for Open Source",
-    "provider": "OpenAI",
-    "audience": "Selected primary or core maintainers of critical, widely used open-source projects",
-    "benefit": "6 months of ChatGPT Pro including Codex, conditional access to Codex Security, and API credits for coding and maintainer automation",
-    "url": "https://openai.com/",
-    "notes": "Applications are reviewed on a rolling basis and selected applicants are notified by email. A public GitHub repository and public profile are required in the application form."
-  }
-]
+[{"audience":"Selected primary or core maintainers of critical, widely used open-source projects","benefit":"6 months of ChatGPT Pro including Codex, conditional access to Codex Security, and API credits for coding and maintainer automation","name":"Codex for Open Source","notes":"Applications are reviewed on a rolling basis and selected applicants are notified by email. A public GitHub repository and public profile are required in the application form.","provider":"OpenAI","url":"https://openai.com/"},{"audience":"Open-source maintainers and contributors who meet Anthropic's eligibility bars, such as 500+ dependent repositories, 100+ dependent packages, 200,000+ combined monthly downloads, 100+ merged pull requests to other people's repos in 12 months, or an OpenSSF criticality score of 0.4 or above","benefit":"6 months of free Claude Ultra for approved recipients","name":"Claude for Open Source","notes":"Limited to 10,000 approved recipients unless Anthropic raises the cap. Check the official page and terms for current eligibility before applying; meeting a bar does not guarantee approval.","provider":"Anthropic","url":"https://claude.com/contact-sales/claude-for-oss"},{"audience":"Verified students","benefit":"Free GitHub Pro while you are a student, GitHub Copilot Student, Pro-level Codespaces access, and partner offers such as $100 in Microsoft Azure credit for students aged 18+","name":"GitHub Student Developer Pack","notes":"Student status must be verified. Partner offers change over time, so check the official pack page for the current list and terms.","provider":"GitHub","url":"https://education.github.com/pack"}]

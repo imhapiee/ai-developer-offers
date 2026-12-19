@@ -19,6 +19,23 @@ in one place, in a format anyone can search and contribute to.
 > eligibility and terms before applying. Being listed here does not guarantee
 > selection.
 
+
+## Trending cloud offers (December 2026)
+
+Cloud credits are trending this month. Highlights checked in December 2026:
+
+| Programme | Who it is for | Benefit |
+| --- | --- | --- |
+| Cloudflare for Startups | Bootstrapped startups (entry tier) | $10K self-apply, up to $350K — entry tier raised from $5K |
+| Google for Startups Cloud | Early startups to funded AI startups | $2K Start tier, up to $350K over 2 years |
+| AWS Activate | Startups pre-Series B | $1K Founders, up to $200K Portfolio |
+| Microsoft for Startups | Startups, no investor needed | Up to $150K Azure credits in stages |
+| Oracle Cloud Free Tier | Anyone (select countries) | $300 for 30 days + Always Free services |
+| Google Cloud Free Trial | New customers | $300 for 90 days |
+
+> Cloud offers change often and eligibility varies. Always confirm on the
+> official programme page before applying.
+
 ## Usage
 
 List every offer in the tracker:

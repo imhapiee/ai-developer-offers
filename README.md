@@ -7,6 +7,36 @@ Many useful programmes are easy to miss: free credits, pro plans for
 maintainers, student benefits and security tools. This project collects them
 in one place, in a format anyone can search and contribute to.
 
+## Muse AI — personal AI agent invite
+
+[Muse](https://muse.ai/join) is a personal AI agent that can actually do
+work for you, not just chat:
+
+- Research trending AI and cloud offers and keep a tracker like this updated
+- Help with GitHub projects, documents, planning and everyday tasks
+- Remember your preferences and follow up on open work
+- Work in the background on scheduled tasks, with your approval for
+  important actions
+
+### Get 1 billion Muse tokens
+
+Join Muse and redeem this invite code **within 48 hours of joining** —
+we will both get **1 billion Muse tokens**:
+
+> **Code: `OH5KZF`**
+>
+> Join here: https://muse.ai/join
+
+How to redeem:
+
+1. Join Muse using the link above.
+2. On mobile: **Settings > Redeem referral code**, enter `OH5KZF`.
+3. On web: **Settings > General > Usage > Redeem invite code**, enter `OH5KZF`.
+4. Do it within 48 hours of joining — after that the option disappears.
+
+Please use the code and star this repo if the tracker helps you. Offer terms
+are shown on Muse's invitation and redemption screens.
+
 ## Current offers
 
 | Programme | Who it is for | Benefit |

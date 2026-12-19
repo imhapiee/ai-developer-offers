@@ -70,5 +70,13 @@
     "benefit": "$300 free credit for 90 days",
     "url": "https://cloud.google.com/free",
     "notes": "Personal account is enough. Check official page for terms."
+  },
+  {
+    "name": "Muse AI Invite",
+    "provider": "Muse (Meta)",
+    "audience": "New Muse users, within 48 hours of joining",
+    "benefit": "Redeem invite code OH5KZF in Settings within 48 hours of joining and both you and the inviter get 1 billion Muse tokens",
+    "url": "https://muse.ai/join",
+    "notes": "Join at https://muse.ai/join, then redeem code OH5KZF in Settings > Redeem referral code (mobile) or Settings > General > Usage > Redeem invite code (web) within 48 hours. Terms are shown on the invitation/redemption screen."
   }
 ]

@@ -44,11 +44,47 @@ are shown on Muse's invitation and redemption screens.
 | Codex for Open Source | Selected maintainers of critical, widely used open-source projects | 6 months of ChatGPT Pro including Codex, conditional Codex Security access, and API credits |
 | Claude for Open Source | Maintainers and contributors who meet Anthropic's eligibility bars (for example 500+ dependent repositories or 200,000+ monthly downloads) | 6 months of free Claude Ultra for approved recipients |
 | GitHub Student Developer Pack | Verified students | Free GitHub Pro while you are a student, Copilot Student, Codespaces access, and partner offers |
+| [Google AI Plus for Students](https://one.google.com/ai-student) | Eligible full-time students aged 18+ in supported countries, verified via SheerID | Google AI Plus at no charge for one year, with more Gemini access and 400 GB storage — redeem by 31 Dec 2026 |
+| [Codex for Students](https://learn.chatgpt.com/community/students) | Verified current students at degree-granting universities in the US or Canada, residing there when claiming | $100 in ChatGPT credits (2,500 credits) to use in Codex, expiring 12 months after the grant |
+| [Grok for Builders](https://grok.com/builders) | Developers and open-source maintainers building with Grok (application-based) | Ultra subscription for everyone accepted into the programme, early access to new features, and a direct line to the Grok team |
 
 > Offers change often. Always check the official programme page for current
 > eligibility and terms before applying. Being listed here does not guarantee
 > selection.
 
+### New on 19 December 2026: Google AI Plus for students
+
+Google's official AI plans page says students can get Google AI Plus at no
+charge for one year. The plan varies by country (some countries offer Google
+AI Pro instead), a valid payment method is required at sign-up, and it renews
+at the standard monthly price after the free year unless you cancel. Redeem
+by **31 December 2026** and check the
+[official student page](https://one.google.com/ai-student) for your country's
+terms before signing up.
+
+### New on 19 December 2026: Codex credits for students
+
+OpenAI's official Codex for Students page says verified university students
+in the United States and Canada can claim **$100 in ChatGPT credits**
+(2,500 credits) to use in Codex. You must be a current student at a
+degree-granting university in the US or Canada and residing there when you
+claim, with a ChatGPT Free, Go, Plus or Pro account. One offer per student;
+credits are added automatically after verification and expire 12 months
+after the grant date. These are ChatGPT credits for Codex, not API credits.
+Check the [official page](https://learn.chatgpt.com/community/students)
+before claiming.
+
+### New on 19 December 2026: Grok for Builders
+
+Grok's official programme page says Grok for Builders is for developers
+and open-source maintainers building with Grok. Everyone accepted into the
+programme gets an Ultra subscription, early access to new models and
+features, and a direct line to the Grok team. Ultra covers Grok Build, the
+Grok API, Grok chat/image/video/Voice, Grok Bot and X benefits under one
+account with one shared usage pool. The official page does not publish how
+long the Ultra subscription lasts or how applicants are selected, so check
+the [official page](https://grok.com/builders) before applying — applying
+does not guarantee acceptance.
 
 ## Trending cloud offers (December 2026)
 
@@ -97,3 +133,38 @@ makes it easy to add new programmes without changing the script.
 ## Licence
 
 MIT
+
+## Finance Analyst — career information
+
+A Finance Analyst helps a company understand its money: income, costs,
+profit, cash flow and future plans. It is a good career path for people
+learning Advanced Excel, accounting and data skills.
+
+### What a Finance Analyst does
+- Prepares monthly reports: profit & loss, balance sheet and cash flow
+- Analyses budget vs actual spending and explains differences (variance analysis)
+- Builds forecasts and financial models in Excel
+- Tracks KPIs like revenue growth, margins and expenses
+- Presents simple charts and insights to managers for decisions
+
+### Skills to learn
+- **Advanced Excel:** VLOOKUP/XLOOKUP, INDEX-MATCH, SUMIF/COUNTIF, PivotTables, charts, dashboards
+- **Accounting basics:** journal entries, P&L, balance sheet, cash flow
+- **Financial modelling:** forecasting, budgeting, scenario analysis
+- **Tools:** Power BI / Tableau, SQL basics, ERP tools like SAP or Oracle
+- **Soft skills:** clear communication, attention to detail, presentation
+
+### Learning path (simple)
+1. Excel basics → Advanced Excel formulas and PivotTables
+2. Accounting fundamentals
+3. Financial statements analysis
+4. Budgeting and forecasting practice with sample company data
+5. Power BI dashboard practice
+6. Apply for Finance Analyst / FP&A Analyst / MIS Executive roles
+
+### Common job titles
+Finance Analyst, FP&A Analyst, MIS Executive, Financial Planning Analyst,
+Business Finance Analyst, Accounts Executive (entry level).
+
+> Salaries and requirements vary by city, company and experience.
+> Always check the official job posting for current details.

@@ -47,6 +47,7 @@ are shown on Muse's invitation and redemption screens.
 | [Google AI Plus for Students](https://one.google.com/ai-student) | Eligible full-time students aged 18+ in supported countries, verified via SheerID | Google AI Plus at no charge for one year, with more Gemini access and 400 GB storage — redeem by 31 Dec 2026 |
 | [Codex for Students](https://learn.chatgpt.com/community/students) | Verified current students at degree-granting universities in the US or Canada, residing there when claiming | $100 in ChatGPT credits (2,500 credits) to use in Codex, expiring 12 months after the grant |
 | [Grok for Builders](https://grok.com/builders) | Developers and open-source maintainers building with Grok (application-based) | Ultra subscription for everyone accepted into the programme, early access to new features, and a direct line to the Grok team |
+| [Qoder Developer Pass Ultra](https://qoder.com/open-source-activity) | Open-source maintainers and active contributors (GitHub account 2+ years old, public open-source activity in the last 90 days, plus a contribution threshold) | 1 month of Qoder Ultra with 20,000 Credits ($200 value) for approved applicants without an active paid subscription; active personal paid subscribers get a 20,000 Add-on Credits pack valid for 3 months |
 
 > Offers change often. Always check the official programme page for current
 > eligibility and terms before applying. Being listed here does not guarantee
@@ -85,6 +86,29 @@ account with one shared usage pool. The official page does not publish how
 long the Ultra subscription lasts or how applicants are selected, so check
 the [official page](https://grok.com/builders) before applying — applying
 does not guarantee acceptance.
+
+### New on 22 December 2026: Qoder Developer Pass Ultra
+
+Qoder's official programme page says Developer Pass Ultra is open to
+open-source maintainers and active contributors. Approved applicants who are
+new users or have a personal account without an active paid subscription get
+**1 month of Qoder Ultra with 20,000 Credits** (a $200 value), which returns
+to the Free plan afterwards with no auto-renewal. Personal accounts with an
+active paid subscription instead get a 20,000 Add-on Credits pack valid for
+3 months; Teams and Enterprise seats are not eligible, though members may
+apply with a personal account.
+
+You need a Qoder account in a supported region, a GitHub account at least
+2 years old, and public open-source activity in the last 90 days, plus any
+one contribution criterion — for example 1,000+ stars across repos you
+maintain, 100+ dependent repos, 50,000+ monthly package downloads, 20+
+merged external pull requests in a year, or 10+ outside contributors in a
+year. Qoder also says people actively maintaining a project below those
+numbers can still apply. Applications are reviewed on a rolling basis within
+5 to 7 business days, only approved applicants are notified, and each
+developer can receive it once. Applying does not guarantee approval — check
+the [official page](https://qoder.com/open-source-activity) and
+[programme terms](https://docs.qoder.com/events/opensource) before applying.
 
 ## Trending cloud offers (December 2026)
 

@@ -96,6 +96,14 @@
     "notes": "Checked 19 Dec 2026 on Grok's official programme page. The page does not publish how long the Ultra subscription lasts, how applicants are selected, or how many places there are. Applying does not guarantee acceptance; check the official page for current terms before applying."
   },
   {
+    "name": "Qoder Developer Pass Ultra",
+    "provider": "Qoder",
+    "audience": "Open-source maintainers and active contributors with a personal Qoder account in a supported region, a GitHub account at least 2 years old, and public open-source activity in the last 90 days, plus any one contribution criterion (for example 1,000+ stars across maintained repos, 100+ dependent repos, 50,000+ monthly package downloads, 20+ merged external PRs in a year, 10+ outside contributors in a year, or core member of a foundation/language project); active maintainers below those numbers may also apply",
+    "benefit": "1 month of Qoder Ultra with 20,000 Credits ($200 value) for approved new users and personal accounts without an active paid subscription; a 20,000 Add-on Credits pack valid for 3 months for approved personal accounts with an active paid subscription",
+    "url": "https://qoder.com/open-source-activity",
+    "notes": "Checked 22 Dec 2026 on Qoder's official programme page and terms (https://docs.qoder.com/events/opensource). Applications reviewed on a rolling basis within 5 to 7 business days; only approved applicants are notified and each developer may receive it once. Teams and Enterprise seats are not eligible, though members may apply with a personal account. The 1-month Ultra returns to the Free plan with no auto-renewal; unused Credits expire and do not roll over. Applying does not guarantee approval."
+  },
+  {
     "name": "Muse AI Invite",
     "provider": "Muse (Meta)",
     "audience": "New Muse users, within 48 hours of joining",

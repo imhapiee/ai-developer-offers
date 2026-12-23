@@ -112,6 +112,14 @@
     "notes": "Checked 23 Dec 2026 on GitHub's official docs. GitHub reevaluates eligibility every month and does not publish a popularity cutoff on that page; check Copilot settings in your GitHub account to see if you qualify. If you qualify, click Get access to GitHub Copilot, configure Copilot use policies, then Save and complete. Free access granted this way cannot be cancelled like a paid plan. Eligibility does not guarantee access."
   },
   {
+    "name": "Kiro for Students",
+    "provider": "Kiro (AWS)",
+    "audience": "Students aged 18 or older currently enrolled at a participating university listed by Kiro; student status verified via SheerID",
+    "benefit": "1,000 Kiro credits per month for one full year at no cost",
+    "url": "https://kiro.dev/students/",
+    "notes": "Checked 23 Dec 2026 on Kiro's official students page and terms (https://kiro.dev/students/terms/). Sign in with an individual account (Google, GitHub or AWS Builder ID), select your university in the Students section of Settings and verify via SheerID with name, date of birth and university email; a student ID or enrolment letter may also be requested. Credits do not roll over, add-on credits are not available on this tier, and upgrading to a paid plan ends Students access with no rejoining. After one year the account is automatically downgraded to the Kiro free tier. If your university is not listed, you cannot join yet; Kiro says it is expanding to more universities."
+  },
+  {
     "name": "Muse AI Invite",
     "provider": "Muse (Meta)",
     "audience": "New Muse users, within 48 hours of joining",

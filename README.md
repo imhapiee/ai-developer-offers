@@ -49,6 +49,7 @@ are shown on Muse's invitation and redemption screens.
 | [Grok for Builders](https://grok.com/builders) | Developers and open-source maintainers building with Grok (application-based) | Ultra subscription for everyone accepted into the programme, early access to new features, and a direct line to the Grok team |
 | [Qoder Developer Pass Ultra](https://qoder.com/open-source-activity) | Open-source maintainers and active contributors (GitHub account 2+ years old, public open-source activity in the last 90 days, plus a contribution threshold) | 1 month of Qoder Ultra with 20,000 Credits ($200 value) for approved applicants without an active paid subscription; active personal paid subscribers get a 20,000 Add-on Credits pack valid for 3 months |
 | [GitHub Copilot Pro for Teachers and Open Source Maintainers](https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-teachers-and-os-maintainers) | Verified teachers on GitHub Education, or maintainers of a popular open-source repository | Free access to Copilot Pro while you remain eligible; GitHub rechecks eligibility every month |
+| [Kiro for Students](https://kiro.dev/students/) | Students aged 18+ at a participating university, verified via SheerID | 1,000 Kiro credits per month for one full year at no cost; credits do not roll over |
 
 > Offers change often. Always check the official programme page for current
 > eligibility and terms before applying. Being listed here does not guarantee
@@ -124,6 +125,26 @@ complete**. Free access granted this way cannot be cancelled like a paid
 plan. Check the
 [official GitHub docs](https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-teachers-and-os-maintainers)
 before relying on it — eligibility does not guarantee access.
+
+### New on 23 December 2026: Kiro free for students for one year
+
+Kiro's official students page says eligible university students can get
+**1,000 Kiro credits per month for one full year at no cost**. You must be
+at least 18 and enrolled at a participating university — Kiro lists the
+eligible schools on its page and says it is expanding to more. Sign in with
+an individual account (Google, GitHub or AWS Builder ID), go to the
+**Students** section in Settings, select your university and verify through
+SheerID with your name, date of birth and university email; you may also be
+asked for a student ID or enrolment letter.
+
+Credits do not roll over month to month, add-on credits are not available
+on this tier, and upgrading to a paid plan ends your Students access (you
+cannot rejoin afterwards). After the year, your account is automatically
+downgraded to the Kiro free tier and you keep your work. If your university
+is not listed yet, you cannot join yet — you can leave your university
+email on the page to be notified. Check the
+[official page](https://kiro.dev/students/) and
+[programme terms](https://kiro.dev/students/terms/) before signing up.
 
 ## Trending cloud offers (December 2026)
 

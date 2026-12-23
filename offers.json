@@ -104,6 +104,14 @@
     "notes": "Checked 22 Dec 2026 on Qoder's official programme page and terms (https://docs.qoder.com/events/opensource). Applications reviewed on a rolling basis within 5 to 7 business days; only approved applicants are notified and each developer may receive it once. Teams and Enterprise seats are not eligible, though members may apply with a personal account. The 1-month Ultra returns to the Free plan with no auto-renewal; unused Credits expire and do not roll over. Applying does not guarantee approval."
   },
   {
+    "name": "GitHub Copilot Pro for Teachers and Open Source Maintainers",
+    "provider": "GitHub",
+    "audience": "Verified teachers on GitHub Education, or maintainers of a popular open-source repository",
+    "benefit": "Free access to GitHub Copilot Pro while you remain eligible",
+    "url": "https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-teachers-and-os-maintainers",
+    "notes": "Checked 23 Dec 2026 on GitHub's official docs. GitHub reevaluates eligibility every month and does not publish a popularity cutoff on that page; check Copilot settings in your GitHub account to see if you qualify. If you qualify, click Get access to GitHub Copilot, configure Copilot use policies, then Save and complete. Free access granted this way cannot be cancelled like a paid plan. Eligibility does not guarantee access."
+  },
+  {
     "name": "Muse AI Invite",
     "provider": "Muse (Meta)",
     "audience": "New Muse users, within 48 hours of joining",

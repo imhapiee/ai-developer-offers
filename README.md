@@ -48,6 +48,7 @@ are shown on Muse's invitation and redemption screens.
 | [Codex for Students](https://learn.chatgpt.com/community/students) | Verified current students at degree-granting universities in the US or Canada, residing there when claiming | $100 in ChatGPT credits (2,500 credits) to use in Codex, expiring 12 months after the grant |
 | [Grok for Builders](https://grok.com/builders) | Developers and open-source maintainers building with Grok (application-based) | Ultra subscription for everyone accepted into the programme, early access to new features, and a direct line to the Grok team |
 | [Qoder Developer Pass Ultra](https://qoder.com/open-source-activity) | Open-source maintainers and active contributors (GitHub account 2+ years old, public open-source activity in the last 90 days, plus a contribution threshold) | 1 month of Qoder Ultra with 20,000 Credits ($200 value) for approved applicants without an active paid subscription; active personal paid subscribers get a 20,000 Add-on Credits pack valid for 3 months |
+| [GitHub Copilot Pro for Teachers and Open Source Maintainers](https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-teachers-and-os-maintainers) | Verified teachers on GitHub Education, or maintainers of a popular open-source repository | Free access to Copilot Pro while you remain eligible; GitHub rechecks eligibility every month |
 
 > Offers change often. Always check the official programme page for current
 > eligibility and terms before applying. Being listed here does not guarantee
@@ -109,6 +110,20 @@ numbers can still apply. Applications are reviewed on a rolling basis within
 developer can receive it once. Applying does not guarantee approval — check
 the [official page](https://qoder.com/open-source-activity) and
 [programme terms](https://docs.qoder.com/events/opensource) before applying.
+
+### New on 23 December 2026: GitHub Copilot Pro free for teachers and maintainers
+
+GitHub's official docs say verified teachers on GitHub Education and
+maintainers of a popular open-source repository can get **free access to
+Copilot Pro** while they remain eligible. GitHub reevaluates eligibility
+every month and does not publish a popularity cutoff on that page, so check
+**Copilot settings** in your GitHub account: if you qualify, you will see a
+"GitHub Copilot Pro" page saying you are eligible. Click **Get access to
+GitHub Copilot**, configure the Copilot use policies, then **Save and
+complete**. Free access granted this way cannot be cancelled like a paid
+plan. Check the
+[official GitHub docs](https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-teachers-and-os-maintainers)
+before relying on it — eligibility does not guarantee access.
 
 ## Trending cloud offers (December 2026)
 

@@ -120,6 +120,14 @@
     "notes": "Checked 23 Dec 2026 on Kiro's official students page and terms (https://kiro.dev/students/terms/). Sign in with an individual account (Google, GitHub or AWS Builder ID), select your university in the Students section of Settings and verify via SheerID with name, date of birth and university email; a student ID or enrolment letter may also be requested. Credits do not roll over, add-on credits are not available on this tier, and upgrading to a paid plan ends Students access with no rejoining. After one year the account is automatically downgraded to the Kiro free tier. If your university is not listed, you cannot join yet; Kiro says it is expanding to more universities."
   },
   {
+    "name": "Chainguard for Open Source Maintainers",
+    "provider": "Chainguard",
+    "audience": "Maintainers or core committers of non-commercial open-source projects published under an OSI-approved licence with source in a publicly accessible repository; donations and sponsorships are fine, but the project must not make a profit from paid tiers or commercial services",
+    "benefit": "Free Chainguard Team plan (normally $500/month), including each month: 5 hardened container images of your choice plus 1 TB of image downloads, Java/Python/JavaScript/.NET/Go libraries with 1M package pulls, 1,000 vCPU-hours of hardened CI runners, 1,000 vCPU-hours of hardened sandbox compute, 1,000+ hardened GitHub Actions with 60,000 minutes, 5M Guardener tokens, and unlimited members with 500 GB of private artifact storage",
+    "url": "https://www.chainguard.dev/chainguard-for-maintainers",
+    "notes": "Checked 23 Dec 2026 on Chainguard's official programme page and launch post (https://www.chainguard.dev/unchained/introducing-chainguard-for-open-source-maintainers). Chainguard says a real person reads every application, aims to reply within 5 business days, and emails approved projects an offer code. Checks and Workspaces limits can be raised on request. Applying does not guarantee approval."
+  },
+  {
     "name": "Muse AI Invite",
     "provider": "Muse (Meta)",
     "audience": "New Muse users, within 48 hours of joining",

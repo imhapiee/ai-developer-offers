@@ -50,6 +50,7 @@ are shown on Muse's invitation and redemption screens.
 | [Qoder Developer Pass Ultra](https://qoder.com/open-source-activity) | Open-source maintainers and active contributors (GitHub account 2+ years old, public open-source activity in the last 90 days, plus a contribution threshold) | 1 month of Qoder Ultra with 20,000 Credits ($200 value) for approved applicants without an active paid subscription; active personal paid subscribers get a 20,000 Add-on Credits pack valid for 3 months |
 | [GitHub Copilot Pro for Teachers and Open Source Maintainers](https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-teachers-and-os-maintainers) | Verified teachers on GitHub Education, or maintainers of a popular open-source repository | Free access to Copilot Pro while you remain eligible; GitHub rechecks eligibility every month |
 | [Kiro for Students](https://kiro.dev/students/) | Students aged 18+ at a participating university, verified via SheerID | 1,000 Kiro credits per month for one full year at no cost; credits do not roll over |
+| [Chainguard for Open Source Maintainers](https://www.chainguard.dev/chainguard-for-maintainers) | Maintainers or core committers of non-commercial open-source projects (OSI-approved licence, public repository; donations/sponsorships are fine) | Free Chainguard Team plan (normally $500/month): hardened containers, libraries, CI runners and agent sandboxes with monthly limits |
 
 > Offers change often. Always check the official programme page for current
 > eligibility and terms before applying. Being listed here does not guarantee
@@ -145,6 +146,29 @@ is not listed yet, you cannot join yet — you can leave your university
 email on the page to be notified. Check the
 [official page](https://kiro.dev/students/) and
 [programme terms](https://kiro.dev/students/terms/) before signing up.
+
+### New on 23 December 2026: Chainguard Team free for open-source maintainers
+
+Chainguard's official programme page says maintainers of non-commercial
+open-source projects can get the **Chainguard Team plan for free**
+(normally $500 a month). Each month it includes 5 hardened container images
+of your choice with 1 TB of image downloads, hardened Java, Python,
+JavaScript, .NET and Go libraries with 1 million package pulls, 1,000
+vCPU-hours of hardened CI runners, 1,000 vCPU-hours of hardened sandbox
+compute for you and your coding agents, 1,000+ hardened GitHub Actions with
+60,000 minutes, 5M Guardener tokens, and unlimited members with 500 GB of
+private artifact storage. Checks and Workspaces limits can be raised on
+request.
+
+Your project must use an OSI-approved licence, have its source in a public
+repository, and not make a profit from paid tiers or commercial services
+(donations and sponsorships are fine), and you must be a maintainer or core
+committer. Chainguard says a real person reads every application, aims to
+reply within 5 business days, and emails approved projects an offer code.
+Applying does not guarantee approval — check the
+[official page](https://www.chainguard.dev/chainguard-for-maintainers) and
+[launch post](https://www.chainguard.dev/unchained/introducing-chainguard-for-open-source-maintainers)
+before applying.
 
 ## Trending cloud offers (December 2026)
 

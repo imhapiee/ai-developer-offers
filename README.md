@@ -51,6 +51,7 @@ are shown on Muse's invitation and redemption screens.
 | [GitHub Copilot Pro for Teachers and Open Source Maintainers](https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-teachers-and-os-maintainers) | Verified teachers on GitHub Education, or maintainers of a popular open-source repository | Free access to Copilot Pro while you remain eligible; GitHub rechecks eligibility every month |
 | [Kiro for Students](https://kiro.dev/students/) | Students aged 18+ at a participating university, verified via SheerID | 1,000 Kiro credits per month for one full year at no cost; credits do not roll over |
 | [Chainguard for Open Source Maintainers](https://www.chainguard.dev/chainguard-for-maintainers) | Maintainers or core committers of non-commercial open-source projects (OSI-approved licence, public repository; donations/sponsorships are fine) | Free Chainguard Team plan (normally $500/month): hardened containers, libraries, CI runners and agent sandboxes with monthly limits |
+| [Microsoft Azure for Students](https://azure.microsoft.com/en-gb/free/students) | Full-time students aged 18+ at an accredited, degree-granting two-year or four-year institution, verified through their institution email | $100 in Azure credits to use within 12 months on most Azure products, plus select free services — no credit card required at sign-up |
 
 > Offers change often. Always check the official programme page for current
 > eligibility and terms before applying. Being listed here does not guarantee
@@ -169,6 +170,27 @@ Applying does not guarantee approval — check the
 [official page](https://www.chainguard.dev/chainguard-for-maintainers) and
 [launch post](https://www.chainguard.dev/unchained/introducing-chainguard-for-open-source-maintainers)
 before applying.
+
+### New on 24 December 2026: Microsoft Azure for Students — $100 credit, no card
+
+Microsoft's official Azure for Students pages say eligible students get
+**$100 in Azure credits to use within 12 months** on most Azure products,
+plus select free services, **without a credit card at sign-up**. You must
+be 18 or older, a full-time student at an accredited, degree-granting
+two-year or four-year institution, and verify your academic status through
+your institution's email address. It is not available for MOOCs or other
+professional training from for-profit organisations.
+
+The offer is limited to one Azure for Students subscription per eligible
+customer, is non-transferable, and cannot be combined with other offers
+unless Microsoft permits it. Unused credits cannot be carried over or
+transferred, credits cannot be used for Azure Marketplace offers or some
+separately licensed products, and Microsoft says activations are limited
+while supplies last. If you use up the credits, the subscription is
+disabled unless you upgrade to pay-as-you-go. Check the
+[official student page](https://azure.microsoft.com/en-gb/free/students)
+and [offer details](https://azure.microsoft.com/offers/ms-azr-0170p/)
+before signing up — meeting the rules does not guarantee activation.
 
 ## Trending cloud offers (December 2026)
 

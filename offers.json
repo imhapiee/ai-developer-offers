@@ -128,6 +128,14 @@
     "notes": "Checked 23 Dec 2026 on Chainguard's official programme page and launch post (https://www.chainguard.dev/unchained/introducing-chainguard-for-open-source-maintainers). Chainguard says a real person reads every application, aims to reply within 5 business days, and emails approved projects an offer code. Checks and Workspaces limits can be raised on request. Applying does not guarantee approval."
   },
   {
+    "name": "Microsoft Azure for Students",
+    "provider": "Microsoft Azure",
+    "audience": "Full-time students aged 18 or older at an accredited, degree-granting two-year or four-year educational institution, verified through their institution email address; not available for MOOCs or other professional training from for-profit organisations",
+    "benefit": "$100 in Azure credits to use within 12 months on most Azure products, plus select free services, with no credit card required at sign-up",
+    "url": "https://azure.microsoft.com/en-gb/free/students",
+    "notes": "Checked 24 Dec 2026 on Microsoft's official Azure for Students page and offer details (https://azure.microsoft.com/offers/ms-azr-0170p/). Limited to one Azure for Students subscription per eligible customer, non-transferable, and cannot be combined with other offers unless Microsoft permits it. Unused credits cannot be carried over or transferred; credits cannot be used for Azure Marketplace offers or some separately licensed products. Microsoft says activations are limited while supplies last and it may terminate the offer at its discretion. If credits are exhausted the subscription is disabled unless upgraded to pay-as-you-go."
+  },
+  {
     "name": "Muse AI Invite",
     "provider": "Muse (Meta)",
     "audience": "New Muse users, within 48 hours of joining",

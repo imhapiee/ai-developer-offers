@@ -144,6 +144,14 @@
     "notes": "Checked 24 Dec 2026 on Coursera's official certificate page and Google certificate terms (https://www.coursera.org/google-career-certificates). The certificate costs $49 per month in the U.S. and Canada (prices may vary elsewhere) and has eight courses of about an hour each with no prerequisites; the AI Pro trial is optional and not required to earn the certificate. One trial per user; a Google Account and a valid form of payment are required at sign-up, and unless cancelled Google One charges $19.99 USD or the then-current fee per month after the trial. The offer does not apply to some existing Google One users (higher tier, add-on, non-manager family plan, or third-party subscription)."
   },
   {
+    "name": "Sentry for Open Source",
+    "provider": "Sentry",
+    "audience": "Open-source projects released under a friendly licence such as Apache or MIT; application-based",
+    "benefit": "Free Open-Source Sponsorship Plan with Business features and no term limit, including 5M errors, 5,000GB logs, 1B spans, 100K replays, 500 cron monitors, 25 uptime monitors, profiling hours, 10GB of attachments, 1,000 size analysis uploads, and Seer (Sentry's AI debugging agent) for 5 active contributors",
+    "url": "https://sentry.io/for/open-source/",
+    "notes": "Checked 24 Dec 2026 on Sentry's official programme page. Apply for a free Sentry account for your open-source project; Sentry says to make sure it is released under a friendly licence like Apache or MIT. An on-demand budget can be enabled for usage beyond the plan. Applying does not guarantee approval; check the official page for current terms before applying."
+  },
+  {
     "name": "Muse AI Invite",
     "provider": "Muse (Meta)",
     "audience": "New Muse users, within 48 hours of joining",

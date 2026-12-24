@@ -53,6 +53,7 @@ are shown on Muse's invitation and redemption screens.
 | [Chainguard for Open Source Maintainers](https://www.chainguard.dev/chainguard-for-maintainers) | Maintainers or core committers of non-commercial open-source projects (OSI-approved licence, public repository; donations/sponsorships are fine) | Free Chainguard Team plan (normally $500/month): hardened containers, libraries, CI runners and agent sandboxes with monthly limits |
 | [Microsoft Azure for Students](https://azure.microsoft.com/en-gb/free/students) | Full-time students aged 18+ at an accredited, degree-granting two-year or four-year institution, verified through their institution email | $100 in Azure credits to use within 12 months on most Azure products, plus select free services — no credit card required at sign-up |
 | [Google AI Pro trial via Coursera](https://www.coursera.org/google-certificates/google-ai) | Learners who buy the Google AI Professional Certificate on Coursera (not financial-aid learners) and received the offer from Coursera | 3-month no-cost trial of Google AI Pro — redeem by 31 Dec 2026; payment method required and it auto-renews unless cancelled |
+| [Sentry for Open Source](https://sentry.io/for/open-source/) | Open-source projects under a friendly licence such as Apache or MIT (application-based) | Free Sponsorship Plan with Business features and no term limit: 5M errors, 1B spans, 100K replays, and Seer AI debugging for 5 active contributors |
 
 > Offers change often. Always check the official programme page for current
 > eligibility and terms before applying. Being listed here does not guarantee
@@ -213,6 +214,22 @@ subscription. Check the
 [official certificate page](https://www.coursera.org/google-certificates/google-ai)
 and [offer terms](https://www.coursera.org/google-career-certificates)
 before enrolling.
+
+### New on 24 December 2026: Sentry free for open-source projects, with AI debugging
+
+Sentry's official programme page says open-source projects can apply for a
+**free Sentry account** under its Open-Source Sponsorship Plan. The plan
+includes Business features with **no term limit**: 5M errors, 5,000GB of
+logs, 1B spans, 100K replays, 500 cron monitors, 25 uptime monitors,
+3K continuous and 150 UI profile hours, 10GB of attachments, 1,000 size
+analysis uploads, and **Seer — Sentry's AI debugging agent — for 5 active
+contributors**. An on-demand budget can be enabled for usage beyond the
+plan.
+
+Sentry asks that your project be released under a friendly licence such as
+Apache or MIT. Applying does not guarantee approval — check the
+[official page](https://sentry.io/for/open-source/) for current terms
+before applying.
 
 ## Trending cloud offers (December 2026)
 

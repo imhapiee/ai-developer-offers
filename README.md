@@ -313,3 +313,28 @@ Business Finance Analyst, Accounts Executive (entry level).
 
 > Salaries and requirements vary by city, company and experience.
 > Always check the official job posting for current details.
+
+## Python courses — learn programming and automation
+
+Python is useful for automation, data work, finance reporting, AI and
+software development. These courses were checked on 24 December 2026.
+Always confirm current price, certificate rules and deadlines on the
+official course page before enrolling.
+
+| Course | Best for | Cost / certificate | What you learn |
+| --- | --- | --- | --- |
+| [Harvard CS50's Introduction to Programming with Python (CS50P)](https://cs50.harvard.edu/python) | Beginners who want a strong foundation | Free to take through OpenCourseWare; verified edX certificate is optional and paid | Functions, variables, conditionals, loops, exceptions, libraries, unit tests, file I/O, regular expressions, classes and objects, plus a final project |
+| [Microsoft Learn: Get Started with Python Programming — Part 1 Fundamentals](https://learn.microsoft.com/en-us/training/paths/get-started-with-python-fundamentals) | Beginners who want a short, practical start | Free Microsoft Learn path; completion achievement, not a professional certificate | First Python program, strings, variables, data types, VS Code setup, pip packages, Booleans and conditional logic |
+| [freeCodeCamp Python Certification](https://www.freecodecamp.org/news/freecodecamps-new-python-certification-is-now-live/) | Learners who want projects and a free verified certificate | Free learning resources and free verified certification after required projects and exam | Functions, loops, dictionaries, sets, classes, data structures, algorithms, workshops, labs, quizzes and five certification projects |
+| [Google Crash Course on Python](https://www.coursera.org/learn/python-crash-course) | Beginners interested in IT automation | Paid Coursera certificate experience; free trial or financial aid may be available for eligible learners | Python syntax, strings, lists, dictionaries, objects, automation basics and simple scripts; beginner level, about 2 weeks at 10 hours/week |
+
+### Simple learning path
+
+1. Start with Microsoft Learn Part 1 for Python basics and VS Code setup.
+2. Take Harvard CS50P for deeper practice, problem sets and a final project.
+3. Build projects with freeCodeCamp and aim for its free verified certificate.
+4. Choose Google Crash Course on Python if your goal is IT automation and you
+   want a Google career-certificate path.
+
+> Course prices, trials, financial aid and certificate rules can change.
+> A certificate does not guarantee a job or income.

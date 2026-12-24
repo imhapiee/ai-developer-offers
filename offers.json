@@ -152,6 +152,38 @@
     "notes": "Checked 24 Dec 2026 on Sentry's official programme page. Apply for a free Sentry account for your open-source project; Sentry says to make sure it is released under a friendly licence like Apache or MIT. An on-demand budget can be enabled for usage beyond the plan. Applying does not guarantee approval; check the official page for current terms before applying."
   },
   {
+    "name": "Harvard CS50's Introduction to Programming with Python (CS50P)",
+    "provider": "Harvard University / CS50",
+    "audience": "Beginners and learners with or without prior programming experience who want to learn Python",
+    "benefit": "Free 10-week OpenCourseWare course covering functions, variables, conditionals, loops, exceptions, libraries, unit tests, file I/O, regular expressions, classes and objects, with problem sets and a final project",
+    "url": "https://cs50.harvard.edu/python",
+    "notes": "Checked 24 Dec 2026 on Harvard CS50's official course page. Anyone can take the course for free through OpenCourseWare; an edX account is needed to submit problem sets and the final project for feedback. A verified edX certificate is optional and paid."
+  },
+  {
+    "name": "Microsoft Learn: Get Started with Python Programming - Part 1 Fundamentals",
+    "provider": "Microsoft Learn",
+    "audience": "Beginner developers and students starting Python",
+    "benefit": "Free 4-module learning path covering first Python code, strings, variables, data types, VS Code and pip setup, Booleans and conditional logic",
+    "url": "https://learn.microsoft.com/en-us/training/paths/get-started-with-python-fundamentals",
+    "notes": "Checked 24 Dec 2026 on Microsoft Learn's official page. This is a learning path with completion achievement, not a professional certification."
+  },
+  {
+    "name": "freeCodeCamp Python Certification",
+    "provider": "freeCodeCamp",
+    "audience": "Self-paced learners who want interactive Python lessons, projects and a verified certificate",
+    "benefit": "Free Python learning resources and free verified certification after completing required projects and passing the exam; covers functions, loops, dictionaries, sets, classes, data structures and algorithms",
+    "url": "https://www.freecodecamp.org/news/freecodecamps-new-python-certification-is-now-live/",
+    "notes": "Checked 24 Dec 2026 on freeCodeCamp's official announcement. The certification includes lessons, workshops, labs, quizzes, five certification projects and a 50-question exam. Exam attempts are limited to one per week."
+  },
+  {
+    "name": "Google Crash Course on Python",
+    "provider": "Google / Coursera",
+    "audience": "Beginners with no prior experience, especially learners interested in IT automation",
+    "benefit": "Beginner Python course covering syntax, strings, lists, dictionaries, objects and automation basics; about 2 weeks at 10 hours per week, with a shareable Google career certificate on completion of the paid certificate experience",
+    "url": "https://www.coursera.org/learn/python-crash-course",
+    "notes": "Checked 24 Dec 2026 on Coursera's official course page. Access to materials, assignments and the certificate requires purchasing the certificate experience; eligible learners may have a free trial or financial aid. Prices vary by country and plan."
+  },
+  {
     "name": "Muse AI Invite",
     "provider": "Muse (Meta)",
     "audience": "New Muse users, within 48 hours of joining",

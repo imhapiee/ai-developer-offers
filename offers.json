@@ -136,6 +136,14 @@
     "notes": "Checked 24 Dec 2026 on Microsoft's official Azure for Students page and offer details (https://azure.microsoft.com/offers/ms-azr-0170p/). Limited to one Azure for Students subscription per eligible customer, non-transferable, and cannot be combined with other offers unless Microsoft permits it. Unused credits cannot be carried over or transferred; credits cannot be used for Azure Marketplace offers or some separately licensed products. Microsoft says activations are limited while supplies last and it may terminate the offer at its discretion. If credits are exhausted the subscription is disabled unless upgraded to pay-as-you-go."
   },
   {
+    "name": "Google AI Pro Trial via Google AI Professional Certificate (Coursera)",
+    "provider": "Google / Coursera",
+    "audience": "Learners who purchase the Google AI Professional Certificate on Coursera and received the offer from Coursera; learners who receive financial aid do not get the trial",
+    "benefit": "3-month no-cost trial of Google AI Pro, redeemable by 31 December 2026 at 11:59 PM PT",
+    "url": "https://www.coursera.org/google-certificates/google-ai",
+    "notes": "Checked 24 Dec 2026 on Coursera's official certificate page and Google certificate terms (https://www.coursera.org/google-career-certificates). The certificate costs $49 per month in the U.S. and Canada (prices may vary elsewhere) and has eight courses of about an hour each with no prerequisites; the AI Pro trial is optional and not required to earn the certificate. One trial per user; a Google Account and a valid form of payment are required at sign-up, and unless cancelled Google One charges $19.99 USD or the then-current fee per month after the trial. The offer does not apply to some existing Google One users (higher tier, add-on, non-manager family plan, or third-party subscription)."
+  },
+  {
     "name": "Muse AI Invite",
     "provider": "Muse (Meta)",
     "audience": "New Muse users, within 48 hours of joining",

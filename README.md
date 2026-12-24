@@ -52,6 +52,7 @@ are shown on Muse's invitation and redemption screens.
 | [Kiro for Students](https://kiro.dev/students/) | Students aged 18+ at a participating university, verified via SheerID | 1,000 Kiro credits per month for one full year at no cost; credits do not roll over |
 | [Chainguard for Open Source Maintainers](https://www.chainguard.dev/chainguard-for-maintainers) | Maintainers or core committers of non-commercial open-source projects (OSI-approved licence, public repository; donations/sponsorships are fine) | Free Chainguard Team plan (normally $500/month): hardened containers, libraries, CI runners and agent sandboxes with monthly limits |
 | [Microsoft Azure for Students](https://azure.microsoft.com/en-gb/free/students) | Full-time students aged 18+ at an accredited, degree-granting two-year or four-year institution, verified through their institution email | $100 in Azure credits to use within 12 months on most Azure products, plus select free services — no credit card required at sign-up |
+| [Google AI Pro trial via Coursera](https://www.coursera.org/google-certificates/google-ai) | Learners who buy the Google AI Professional Certificate on Coursera (not financial-aid learners) and received the offer from Coursera | 3-month no-cost trial of Google AI Pro — redeem by 31 Dec 2026; payment method required and it auto-renews unless cancelled |
 
 > Offers change often. Always check the official programme page for current
 > eligibility and terms before applying. Being listed here does not guarantee
@@ -191,6 +192,27 @@ disabled unless you upgrade to pay-as-you-go. Check the
 [official student page](https://azure.microsoft.com/en-gb/free/students)
 and [offer details](https://azure.microsoft.com/offers/ms-azr-0170p/)
 before signing up — meeting the rules does not guarantee activation.
+
+### New on 24 December 2026: 3 months of Google AI Pro via Coursera
+
+Coursera's official Google AI Professional Certificate page says learners get
+a **3-month no-cost trial of Google AI Pro**. This is not a fully free offer:
+the certificate itself costs **$49 per month in the U.S. and Canada** (prices
+may vary in other countries), and learners who receive financial aid do
+**not** get access to the Google AI Pro trial. The certificate has eight
+courses of about an hour each, with no prerequisites, and the AI Pro trial is
+optional — it is not required to complete the labs or earn the certificate.
+
+Coursera's Google certificate terms say: one trial per user, a Google Account
+is required, and you must **redeem by 31 December 2026 at 11:59 PM PT**. A
+valid form of payment is required at sign-up, and unless you cancel, Google
+One will charge $19.99 USD (or the then-current fee) per month after the
+trial ends. The offer does not apply to some existing Google One users, such
+as those on a higher tier, add-on, non-manager family plan, or third-party
+subscription. Check the
+[official certificate page](https://www.coursera.org/google-certificates/google-ai)
+and [offer terms](https://www.coursera.org/google-career-certificates)
+before enrolling.
 
 ## Trending cloud offers (December 2026)
 

@@ -55,6 +55,7 @@ are shown on Muse's invitation and redemption screens.
 | [Google AI Pro trial via Coursera](https://www.coursera.org/google-certificates/google-ai) | Learners who buy the Google AI Professional Certificate on Coursera (not financial-aid learners) and received the offer from Coursera | 3-month no-cost trial of Google AI Pro — redeem by 31 Dec 2026; payment method required and it auto-renews unless cancelled |
 | [Sentry for Open Source](https://sentry.io/for/open-source/) | Open-source projects under a friendly licence such as Apache or MIT (application-based) | Free Sponsorship Plan with Business features and no term limit: 5M errors, 1B spans, 100K replays, and Seer AI debugging for 5 active contributors |
 | [JetBrains Student Pack](https://www.jetbrains.com/academy/student-pack/) | Full-time students in a programme lasting one year or more, verified with a university email, ISIC/ITIC card, or GitHub Student Developer Pack | Free access to 10 JetBrains IDEs and JetBrains Academy courses, plus a limited JetBrains AI Pro trial; non-commercial educational use only |
+| [Exa for Open Source](https://exa.ai/oss) | Public GitHub repositories with an OSI-approved licence (forks, archived and disabled repos do not qualify; no minimum commits) | Selected projects get $50 to $10,000 in Exa API credits per month, resetting monthly; select projects also get up to $1,000 per month in cash |
 
 > Offers change often. Always check the official programme page for current
 > eligibility and terms before applying. Being listed here does not guarantee
@@ -253,6 +254,29 @@ graduates get 40% off any JetBrains product for two years after the Student
 Pack expires. Check the
 [official page](https://www.jetbrains.com/academy/student-pack/) for
 current terms before applying — verification does not guarantee approval.
+
+### New on 25 December 2026: Exa for Open Source — API credits and cash grants
+
+Exa's official programme page and launch post say open-source projects of
+any size can apply for **Exa for Open Source**. Selected projects receive
+**$50 to $10,000 in Exa API credits per month**, resetting every month, to
+use with a coding agent, run evaluations, or build web search into the
+project. Select projects also receive **up to $1,000 per month in cash**,
+plus integration support, discount codes for downstream users after an
+integration is built, co-marketing opportunities and swag. Exa puts the
+total pools at $1M in credits and $200k in cash.
+
+Your repository must be public on GitHub with an OSI-approved licence;
+forks, archived repositories and disabled repositories do not qualify, and
+there is no minimum number of commits. Exa's team reviews every
+application and sets the grant based on project size, contribution
+frequency and growth, so applying does not guarantee selection or a
+particular amount. If selected, Exa asks you to list it as a sponsor in
+your README using a custom link and, when applicable, prefer Exa as your
+project's default web search provider. Credits cover Exa API usage only
+and sponsored credits reset at the start of the month. Check the
+[official page](https://exa.ai/oss) and
+[launch post](http://exa.ai/blog/exa-for-open-source) before applying.
 
 ## Trending cloud offers (December 2026)
 

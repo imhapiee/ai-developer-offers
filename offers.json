@@ -160,6 +160,14 @@
     "notes": "Checked 25 Dec 2026 on JetBrains' official Student Pack page. No card required. The AI part is a limited trial, not a full AI Pro subscription; after the trial you can continue using the IDEs with the other Student Pack features at no cost. Student licences are strictly for non-commercial educational purposes, including academic research, not paid work. Renew free access each year while you remain a student; graduates get 40% off any JetBrains product for two years after the Student Pack expires. Verification does not guarantee approval."
   },
   {
+    "name": "Exa for Open Source",
+    "provider": "Exa",
+    "audience": "Public GitHub repositories with an OSI-approved licence; forks, archived repositories and disabled repositories do not qualify, and there is no minimum number of commits. Projects of any size can apply",
+    "benefit": "Selected projects receive $50 to $10,000 in Exa API credits per month, resetting monthly; select projects also receive up to $1,000 per month in cash, plus integration support, downstream discount codes, co-marketing opportunities and swag",
+    "url": "https://exa.ai/oss",
+    "notes": "Checked 25 Dec 2026 on Exa's official programme page and launch post (http://exa.ai/blog/exa-for-open-source). Exa puts the total pools at $1M in credits and $200k in cash. Its team reviews every application and sets grants based on project size, contribution frequency and growth; applying does not guarantee selection or a particular amount. Credits cover Exa API usage only (coding-agent search, evals and integrations) and sponsored credits reset at the start of the month. If selected, Exa asks you to list it as a sponsor in your README using a custom link and, when applicable, prefer Exa as your project's default web search provider."
+  },
+  {
     "name": "Harvard CS50's Introduction to Programming with Python (CS50P)",
     "provider": "Harvard University / CS50",
     "audience": "Beginners and learners with or without prior programming experience who want to learn Python",

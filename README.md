@@ -54,6 +54,7 @@ are shown on Muse's invitation and redemption screens.
 | [Microsoft Azure for Students](https://azure.microsoft.com/en-gb/free/students) | Full-time students aged 18+ at an accredited, degree-granting two-year or four-year institution, verified through their institution email | $100 in Azure credits to use within 12 months on most Azure products, plus select free services — no credit card required at sign-up |
 | [Google AI Pro trial via Coursera](https://www.coursera.org/google-certificates/google-ai) | Learners who buy the Google AI Professional Certificate on Coursera (not financial-aid learners) and received the offer from Coursera | 3-month no-cost trial of Google AI Pro — redeem by 31 Dec 2026; payment method required and it auto-renews unless cancelled |
 | [Sentry for Open Source](https://sentry.io/for/open-source/) | Open-source projects under a friendly licence such as Apache or MIT (application-based) | Free Sponsorship Plan with Business features and no term limit: 5M errors, 1B spans, 100K replays, and Seer AI debugging for 5 active contributors |
+| [JetBrains Student Pack](https://www.jetbrains.com/academy/student-pack/) | Full-time students in a programme lasting one year or more, verified with a university email, ISIC/ITIC card, or GitHub Student Developer Pack | Free access to 10 JetBrains IDEs and JetBrains Academy courses, plus a limited JetBrains AI Pro trial; non-commercial educational use only |
 
 > Offers change often. Always check the official programme page for current
 > eligibility and terms before applying. Being listed here does not guarantee
@@ -230,6 +231,28 @@ Sentry asks that your project be released under a friendly licence such as
 Apache or MIT. Applying does not guarantee approval — check the
 [official page](https://sentry.io/for/open-source/) for current terms
 before applying.
+
+### New on 25 December 2026: JetBrains Student Pack — free IDEs and AI trial
+
+JetBrains' official Student Pack page says verified students can unlock
+**10 JetBrains IDEs** — the full versions of IntelliJ IDEA and PyCharm, plus
+GoLand, PhpStorm and others — along with free JetBrains Academy coding
+courses and a **limited JetBrains AI Pro trial**. The AI trial includes
+code completion, AI chat and an AI coding agent that can handle multi-step
+tasks with full project context; it is a trial, not a full AI Pro
+subscription, and after it ends you can continue using the IDEs with the
+other Student Pack features at no cost.
+
+You must be a full-time student in a programme lasting one year or more at
+an accredited institution, and verify with your university email address, an
+ISIC/ITIC card, or a GitHub Student Developer Pack account. JetBrains says
+no card is required. Student licences are strictly for non-commercial
+educational purposes, including academic research — not for paid work.
+Renew your free access each year while you remain a student; JetBrains says
+graduates get 40% off any JetBrains product for two years after the Student
+Pack expires. Check the
+[official page](https://www.jetbrains.com/academy/student-pack/) for
+current terms before applying — verification does not guarantee approval.
 
 ## Trending cloud offers (December 2026)
 

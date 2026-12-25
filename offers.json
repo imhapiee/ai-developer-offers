@@ -152,6 +152,14 @@
     "notes": "Checked 24 Dec 2026 on Sentry's official programme page. Apply for a free Sentry account for your open-source project; Sentry says to make sure it is released under a friendly licence like Apache or MIT. An on-demand budget can be enabled for usage beyond the plan. Applying does not guarantee approval; check the official page for current terms before applying."
   },
   {
+    "name": "JetBrains Student Pack",
+    "provider": "JetBrains",
+    "audience": "Full-time students in an accredited programme lasting one year or more, verified with a university email address, ISIC/ITIC card, or GitHub Student Developer Pack account",
+    "benefit": "Free access to 10 JetBrains IDEs (including full IntelliJ IDEA and PyCharm, GoLand and PhpStorm) and JetBrains Academy courses, plus a limited JetBrains AI Pro trial with code completion, AI chat and an AI coding agent",
+    "url": "https://www.jetbrains.com/academy/student-pack/",
+    "notes": "Checked 25 Dec 2026 on JetBrains' official Student Pack page. No card required. The AI part is a limited trial, not a full AI Pro subscription; after the trial you can continue using the IDEs with the other Student Pack features at no cost. Student licences are strictly for non-commercial educational purposes, including academic research, not paid work. Renew free access each year while you remain a student; graduates get 40% off any JetBrains product for two years after the Student Pack expires. Verification does not guarantee approval."
+  },
+  {
     "name": "Harvard CS50's Introduction to Programming with Python (CS50P)",
     "provider": "Harvard University / CS50",
     "audience": "Beginners and learners with or without prior programming experience who want to learn Python",

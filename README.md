@@ -56,6 +56,7 @@ are shown on Muse's invitation and redemption screens.
 | [Sentry for Open Source](https://sentry.io/for/open-source/) | Open-source projects under a friendly licence such as Apache or MIT (application-based) | Free Sponsorship Plan with Business features and no term limit: 5M errors, 1B spans, 100K replays, and Seer AI debugging for 5 active contributors |
 | [JetBrains Student Pack](https://www.jetbrains.com/academy/student-pack/) | Full-time students in a programme lasting one year or more, verified with a university email, ISIC/ITIC card, or GitHub Student Developer Pack | Free access to 10 JetBrains IDEs and JetBrains Academy courses, plus a limited JetBrains AI Pro trial; non-commercial educational use only |
 | [Exa for Open Source](https://exa.ai/oss) | Public GitHub repositories with an OSI-approved licence (forks, archived and disabled repos do not qualify; no minimum commits) | Selected projects get $50 to $10,000 in Exa API credits per month, resetting monthly; select projects also get up to $1,000 per month in cash |
+| [Kilo Open Source Sponsorship Program](https://kilo.ai/oss) | Open-source projects with a public repository and a valid OSS licence (MIT or equivalent) that enable Kilo Code Reviews on public pull requests | Selected projects get 5 to 25 free Enterprise seats plus automated Code Reviews and free-model access; Growth and Premier tiers also get $20 to $200 in Kilo Credits per month |
 
 > Offers change often. Always check the official programme page for current
 > eligibility and terms before applying. Being listed here does not guarantee
@@ -277,6 +278,34 @@ project's default web search provider. Credits cover Exa API usage only
 and sponsored credits reset at the start of the month. Check the
 [official page](https://exa.ai/oss) and
 [launch post](http://exa.ai/blog/exa-for-open-source) before applying.
+
+### New on 25 December 2026: Kilo Open Source Sponsorship — free Enterprise seats and credits
+
+Kilo's official programme page says selected open-source projects can get
+free access to Kilo's AI coding tools, starting with automated Code Reviews
+on public pull requests. There are three tiers, placed by Kilo during review
+based on repository activity, community size and project visibility:
+**Seed** (smaller, early-stage projects) gets 5 Enterprise seats plus Code
+Reviews; **Growth** (large, active projects) gets 15 Enterprise seats,
+$20–100 in Kilo Credits per month and Code Reviews; **Premier**
+(high-visibility projects) gets 25 Enterprise seats, up to $200 in monthly
+Credits and Code Reviews. All tiers include access to free models, full
+Enterprise access with advanced team features, analytics and priority
+support, plus a direct support channel.
+
+Your project must be open source with a public repository and a valid OSS
+licence (MIT or equivalent; the terms say an OSI-approved licence such as
+MIT, Apache 2.0 or GPL, with an active maintainer who can agree to the
+terms). You must enable Kilo Code Reviews on public pull requests, so Kilo
+will appear in your PR review flow, and consent to being featured in Kilo's
+OSS showcase and marketing materials. Credits are non-transferable, have no
+cash value and do not roll over — unused credits reset at the start of each
+month. Projects with no Code Review activity for 30 consecutive days may be
+removed. Applications are reviewed on a rolling basis and Kilo reaches out
+to selected projects directly, so applying does not guarantee acceptance or
+a particular tier. Check the
+[official page](https://kilo.ai/oss) and
+[programme terms](https://kilo.ai/oss/terms) before applying.
 
 ## Trending cloud offers (December 2026)
 

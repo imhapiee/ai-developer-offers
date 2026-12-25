@@ -168,6 +168,14 @@
     "notes": "Checked 25 Dec 2026 on Exa's official programme page and launch post (http://exa.ai/blog/exa-for-open-source). Exa puts the total pools at $1M in credits and $200k in cash. Its team reviews every application and sets grants based on project size, contribution frequency and growth; applying does not guarantee selection or a particular amount. Credits cover Exa API usage only (coding-agent search, evals and integrations) and sponsored credits reset at the start of the month. If selected, Exa asks you to list it as a sponsor in your README using a custom link and, when applicable, prefer Exa as your project's default web search provider."
   },
   {
+    "name": "Kilo Open Source Sponsorship Program",
+    "provider": "Kilo",
+    "audience": "Open-source projects with a publicly accessible repository, a valid OSI-approved licence (such as MIT, Apache 2.0 or GPL), and an active maintainer who can agree to the programme terms; selected projects must enable Kilo Code Reviews on public pull requests and consent to being featured in Kilo's OSS showcase and marketing",
+    "benefit": "Selected projects receive free Enterprise seats and automated Code Reviews by tier: Seed 5 seats, Growth 15 seats plus $20-100 in Kilo Credits per month, Premier 25 seats plus up to $200 in monthly Credits; all tiers include access to free models, advanced team features, analytics, priority support and a direct support channel",
+    "url": "https://kilo.ai/oss",
+    "notes": "Checked 25 Dec 2026 on Kilo's official programme page and terms (https://kilo.ai/oss/terms). Tier placement is determined during review based on repository activity, community size, contributor count and project visibility; applications are reviewed on a rolling basis and Kilo reaches out to selected projects directly, so applying does not guarantee acceptance or a particular tier. Credits are non-transferable, have no cash value and do not roll over (unused credits reset at the beginning of each month). Projects with no Code Review activity for 30 consecutive days may be removed, and Kilo may terminate participation for inactivity of 90+ days or other reasons in the terms."
+  },
+  {
     "name": "Harvard CS50's Introduction to Programming with Python (CS50P)",
     "provider": "Harvard University / CS50",
     "audience": "Beginners and learners with or without prior programming experience who want to learn Python",

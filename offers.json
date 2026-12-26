@@ -216,6 +216,14 @@
     "notes": "Checked 26 Dec 2026 on Firecrawl's official student programme page. Sign up with your educational email address, enter the student coupon code shown on the official page in Settings > Billing > Coupons, and complete a quick ID check; each student can redeem the programme once and credits are added as soon as the check passes. The official page does not state an expiry date for the credits. Verification does not guarantee approval; check the official page for current terms before signing up."
   },
   {
+    "name": "Modal for Academics",
+    "provider": "Modal",
+    "audience": "Graduate students, postdocs, and professors in academic labs working on submissions to select conferences that require compute resources; undergraduate students cannot receive credits at this time",
+    "benefit": "Up to $20k in Modal compute credits for approved projects, with instant access to GPUs including B200s and H100s and direct research support from Modal engineers and PhDs",
+    "url": "https://modal.com/academics",
+    "notes": "Checked 26 Dec 2026 on Modal's official academics page. The credit amount is determined based on factors like university affiliation, publication history, and project quality, so up to $20k is a ceiling, not a guarantee. Credits can be used towards all compute resources, including in-demand GPU types, but cannot cover team or enterprise subscription fees. Credits last until conference submission results are finalized and cannot be reinstated. A payment method is required so apps do not get interrupted after credits run out. Educators wanting to teach a course should contact Modal partnerships instead. Applying does not guarantee approval."
+  },
+  {
     "name": "Muse AI Invite",
     "provider": "Muse (Meta)",
     "audience": "New Muse users, within 48 hours of joining",

@@ -58,6 +58,7 @@ are shown on Muse's invitation and redemption screens.
 | [Exa for Open Source](https://exa.ai/oss) | Public GitHub repositories with an OSI-approved licence (forks, archived and disabled repos do not qualify; no minimum commits) | Selected projects get $50 to $10,000 in Exa API credits per month, resetting monthly; select projects also get up to $1,000 per month in cash |
 | [Kilo Open Source Sponsorship Program](https://kilo.ai/oss) | Open-source projects with a public repository and a valid OSS licence (MIT or equivalent) that enable Kilo Code Reviews on public pull requests | Selected projects get 5 to 25 free Enterprise seats plus automated Code Reviews and free-model access; Growth and Premier tiers also get $20 to $200 in Kilo Credits per month |
 | [Firecrawl Student Program](https://www.firecrawl.dev/student-program) | Students with a valid academic email, enrolled in a college, university or accredited programme, for educational or personal projects | 10,000 free Firecrawl credits for verified students; no credit card required, one redemption per student |
+| [Modal for Academics](https://modal.com/academics) | Graduate students, postdocs, and professors in academic labs working on submissions to select conferences (not undergraduates) | Up to $20k in Modal compute credits for approved projects, with B200/H100 GPU access; amount depends on affiliation, publications and project quality |
 
 > Offers change often. Always check the official programme page for current
 > eligibility and terms before applying. Being listed here does not guarantee
@@ -324,6 +325,28 @@ soon as the check passes. The official page does not state an expiry date
 for the credits. Verification does not guarantee approval — check the
 [official page](https://www.firecrawl.dev/student-program) for current
 terms before signing up.
+
+### New on 26 December 2026: Modal for Academics — up to $20k in compute credits
+
+Modal's official academics page says graduate students, postdocs, and
+professors in academic labs can apply for **up to $20k in Modal compute
+credits** for research projects. The programme is for people working on
+submissions to select conferences that require compute resources;
+undergraduate students cannot receive credits at this time, and educators
+who want to teach a course should contact Modal's partnerships team
+instead.
+
+Credits can be used towards all Modal compute resources, including
+in-demand GPU types such as B200s and H100s, with no quota request, plus
+direct research support from Modal's engineers and PhDs. Credits cannot
+cover team or enterprise subscription fees. The amount you receive is
+determined by factors like university affiliation, publication history, and
+project quality, so $20k is a ceiling, not a guarantee. Credits last until
+conference submission results are finalized and cannot be reinstated, and a
+payment method is required so your apps do not get interrupted after the
+credits run out. Applying does not guarantee approval — check the
+[official page](https://modal.com/academics) for current terms before
+applying.
 
 ## Trending cloud offers (December 2026)
 

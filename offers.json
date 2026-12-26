@@ -208,6 +208,14 @@
     "notes": "Checked 24 Dec 2026 on Coursera's official course page. Access to materials, assignments and the certificate requires purchasing the certificate experience; eligible learners may have a free trial or financial aid. Prices vary by country and plan."
   },
   {
+    "name": "Firecrawl Student Program",
+    "provider": "Firecrawl",
+    "audience": "Students with a valid academic email address, enrolled in a college, university or accredited programme, using credits for educational or personal projects",
+    "benefit": "10,000 free Firecrawl credits for verified students, with no credit card required",
+    "url": "https://www.firecrawl.dev/student-program",
+    "notes": "Checked 26 Dec 2026 on Firecrawl's official student programme page. Sign up with your educational email address, enter the student coupon code shown on the official page in Settings > Billing > Coupons, and complete a quick ID check; each student can redeem the programme once and credits are added as soon as the check passes. The official page does not state an expiry date for the credits. Verification does not guarantee approval; check the official page for current terms before signing up."
+  },
+  {
     "name": "Muse AI Invite",
     "provider": "Muse (Meta)",
     "audience": "New Muse users, within 48 hours of joining",

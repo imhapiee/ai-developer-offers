@@ -57,6 +57,7 @@ are shown on Muse's invitation and redemption screens.
 | [JetBrains Student Pack](https://www.jetbrains.com/academy/student-pack/) | Full-time students in a programme lasting one year or more, verified with a university email, ISIC/ITIC card, or GitHub Student Developer Pack | Free access to 10 JetBrains IDEs and JetBrains Academy courses, plus a limited JetBrains AI Pro trial; non-commercial educational use only |
 | [Exa for Open Source](https://exa.ai/oss) | Public GitHub repositories with an OSI-approved licence (forks, archived and disabled repos do not qualify; no minimum commits) | Selected projects get $50 to $10,000 in Exa API credits per month, resetting monthly; select projects also get up to $1,000 per month in cash |
 | [Kilo Open Source Sponsorship Program](https://kilo.ai/oss) | Open-source projects with a public repository and a valid OSS licence (MIT or equivalent) that enable Kilo Code Reviews on public pull requests | Selected projects get 5 to 25 free Enterprise seats plus automated Code Reviews and free-model access; Growth and Premier tiers also get $20 to $200 in Kilo Credits per month |
+| [Firecrawl Student Program](https://www.firecrawl.dev/student-program) | Students with a valid academic email, enrolled in a college, university or accredited programme, for educational or personal projects | 10,000 free Firecrawl credits for verified students; no credit card required, one redemption per student |
 
 > Offers change often. Always check the official programme page for current
 > eligibility and terms before applying. Being listed here does not guarantee
@@ -306,6 +307,23 @@ to selected projects directly, so applying does not guarantee acceptance or
 a particular tier. Check the
 [official page](https://kilo.ai/oss) and
 [programme terms](https://kilo.ai/oss/terms) before applying.
+
+### New on 26 December 2026: Firecrawl — 10,000 free credits for students
+
+Firecrawl's official student programme page says verified students can get
+**10,000 free Firecrawl credits** to build real projects with its web-data
+API for AI agents, with **no credit card required**. You must have a valid
+academic email address, be enrolled in a college, university or accredited
+programme, and use the credits for educational or personal projects.
+
+To claim: sign up for Firecrawl with your educational email address, go to
+**Settings → Billing → Coupons** and enter the student coupon code shown on
+the official page, then complete a quick ID check. Firecrawl says each
+student can redeem the programme once, and the 10,000 credits are added as
+soon as the check passes. The official page does not state an expiry date
+for the credits. Verification does not guarantee approval — check the
+[official page](https://www.firecrawl.dev/student-program) for current
+terms before signing up.
 
 ## Trending cloud offers (December 2026)
 

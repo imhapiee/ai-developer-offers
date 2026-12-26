@@ -59,6 +59,7 @@ are shown on Muse's invitation and redemption screens.
 | [Kilo Open Source Sponsorship Program](https://kilo.ai/oss) | Open-source projects with a public repository and a valid OSS licence (MIT or equivalent) that enable Kilo Code Reviews on public pull requests | Selected projects get 5 to 25 free Enterprise seats plus automated Code Reviews and free-model access; Growth and Premier tiers also get $20 to $200 in Kilo Credits per month |
 | [Firecrawl Student Program](https://www.firecrawl.dev/student-program) | Students with a valid academic email, enrolled in a college, university or accredited programme, for educational or personal projects | 10,000 free Firecrawl credits for verified students; no credit card required, one redemption per student |
 | [Modal for Academics](https://modal.com/academics) | Graduate students, postdocs, and professors in academic labs working on submissions to select conferences (not undergraduates) | Up to $20k in Modal compute credits for approved projects, with B200/H100 GPU access; amount depends on affiliation, publications and project quality |
+| [Netlify Open Source Plan](https://www.netlify.com/legal/open-source-policy/) | Non-commercial open-source projects with an OSI-approved or qualifying Creative Commons licence and a Code of Conduct | Free plan with 10,000 credits per month, free production deploys and unlimited team members; a Netlify link on the site is required |
 
 > Offers change often. Always check the official programme page for current
 > eligibility and terms before applying. Being listed here does not guarantee
@@ -347,6 +348,28 @@ payment method is required so your apps do not get interrupted after the
 credits run out. Applying does not guarantee approval — check the
 [official page](https://modal.com/academics) for current terms before
 applying.
+
+### New on 26 December 2026: Netlify Open Source Plan — 10,000 free credits a month
+
+Netlify's official Open Source Plan Policy page says qualifying open-source
+projects can host their project site on a **free Open Source plan** with
+**10,000 credits per month**, free production deploys and unlimited team
+members, and sites remain active even if credits run out. Extra credits are
+available at the Pro plan rate. Good fits include documentation, change
+histories, issue trackers and team blogs for open-source-licensed software.
+
+To qualify, your project needs a licence on the Open Source Initiative
+approved list (or a qualifying Creative Commons licence), a Code of Conduct
+at the top level of the repository or prominently in the documentation, and
+a link to Netlify on your main page or all internal pages — a premade badge
+or a "This site is powered by Netlify" link. The project must not be
+commercial, including commercial support or hosting services. Apply through
+the form linked on the official page for Netlify's review; Netlify says
+sites that do not appear to be about open-source-licensed software, or that
+lack the Netlify link, may be downgraded after notice. Applying does not
+guarantee approval — check the
+[official policy page](https://www.netlify.com/legal/open-source-policy/)
+for current terms before applying.
 
 ## Trending cloud offers (December 2026)
 

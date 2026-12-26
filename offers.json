@@ -224,6 +224,14 @@
     "notes": "Checked 26 Dec 2026 on Modal's official academics page. The credit amount is determined based on factors like university affiliation, publication history, and project quality, so up to $20k is a ceiling, not a guarantee. Credits can be used towards all compute resources, including in-demand GPU types, but cannot cover team or enterprise subscription fees. Credits last until conference submission results are finalized and cannot be reinstated. A payment method is required so apps do not get interrupted after credits run out. Educators wanting to teach a course should contact Modal partnerships instead. Applying does not guarantee approval."
   },
   {
+    "name": "Netlify Open Source Plan",
+    "provider": "Netlify",
+    "audience": "Non-commercial open-source projects with an OSI-approved or qualifying Creative Commons licence and a Code of Conduct, hosting a site directly related to the project community",
+    "benefit": "Free Open Source plan with 10,000 credits per month, free production deploys and unlimited team members; sites remain active even if credits run out",
+    "url": "https://www.netlify.com/legal/open-source-policy/",
+    "notes": "Checked 26 Dec 2026 on Netlify's official Open Source Plan Policy page. The project must feature a link to Netlify on its main page or all internal pages (premade badge or 'This site is powered by Netlify' link), must not be a commercial project (including commercial support or hosting services), and is reviewed via Netlify's application form. Additional credits are available at the Pro plan rate. Netlify says sites that do not appear to be about open-source-licensed software or lack the Netlify link may be downgraded after notice. Applying does not guarantee approval."
+  },
+  {
     "name": "Muse AI Invite",
     "provider": "Muse (Meta)",
     "audience": "New Muse users, within 48 hours of joining",
